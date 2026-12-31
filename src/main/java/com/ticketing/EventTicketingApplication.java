@@ -1,13 +1,13 @@
-package com.gym;
+package com.ticketing;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class GymApiApplication {
+public class EventTicketingApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(GymApiApplication.class, args);
+		SpringApplication.run(EventTicketingApplication.class, args);
 	}
 
 }

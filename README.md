@@ -1,9 +1,9 @@
-# Gym & Fitness API
+# Event Ticketing API
 
 Spring Boot REST API for 5COSC019W Object Oriented Programming.
 
-- **Domain:** 8, Gym & Fitness
-- **Variant:** B, weekly booking limit by membership
+- **Domain:** 4, Event Ticketing
+- **Variant:** C, per-attendee purchase limit
 - **Personal extension:** to be added
 
 ## How to run
