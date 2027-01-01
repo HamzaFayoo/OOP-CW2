@@ -1,4 +1,6 @@
 package com.ticketing.repository;
 
-public interface AttendeeRepository {
+import com.ticketing.model.Attendee;
+
+public interface AttendeeRepository extends CrudStore<Attendee, Long> {
 }
